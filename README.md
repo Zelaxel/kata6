@@ -1,5 +1,5 @@
 # Kata6
-Continuación de la kata 6. Implementacion de un web service.
+Continuación de la kata 5. Implementacion de un web service.
 ## Objetivos
 - **Uso de patrón adapter** Usar un patron adapter para mostrar un histograma en el web service.
 ## Implementación
